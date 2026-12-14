@@ -1,0 +1,14 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/FSM.vhd,1733000252,vhdl,,,,fsm,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/base_de_temps.vhd,1732398507,vhdl,,,,base_de_temps,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/collision_detect.vhd,1733612692,vhdl,,,,collision_detect,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/game.vhd,1733612850,vhdl,,,,game,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/gestion_briques.vhd,1733515422,vhdl,,,,gestion_briques,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/mvm_balle.vhd,1733612810,vhdl,,,,mvm_balle,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/mvt_raquette.vhd,1733612428,vhdl,,,,mvt_raquette,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/score_count.vhd,1732460630,vhdl,,,,score_count,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/new/edge_detector.vhd,1733606986,vhdl,,,,reg_b,,,,,,,,
+C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/new/testbench.vhd,1733136728,vhdl,,,,game_tb,,,,,,,,

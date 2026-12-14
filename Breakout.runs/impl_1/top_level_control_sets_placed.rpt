@@ -1,0 +1,97 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Sun Jan  5 16:09:08 2025
+| Host         : DESKTOP-P545GEQ running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file top_level_control_sets_placed.rpt
+| Design       : top_level
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    19 |
+|    Minimum number of control sets                        |    19 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    73 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    19 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     3 |
+| >= 10 to < 12      |     2 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     2 |
+| >= 16              |    10 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              75 |           35 |
+| No           | No                    | Yes                    |              26 |            9 |
+| No           | Yes                   | No                     |             160 |           56 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |               4 |            1 |
+| Yes          | Yes                   | No                     |             134 |           39 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------------------------------------------------+--------------------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |                      Enable Signal                      |                 Set/Reset Signal                 | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+---------------------------------------------------------+--------------------------------------------------+------------------+----------------+--------------+
+|  gameclock     | game_core/FSMachine/FSM_onehot_current_state[3]_i_1_n_0 | reset_IBUF                                       |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | VGA/VGA_bitmap_inst/new_line_en                         | reset_IBUF                                       |                5 |              9 |         1.80 |
+|  clk_IBUF_BUFG | VGA/display_controller_inst/current_y[8]_i_2_n_0        | VGA/display_controller_inst/current_y[8]_i_1_n_0 |                3 |              9 |         3.00 |
+|  gameclock     | game_core/mouvement_raquette/counter_updown[9]_i_1_n_0  | reset_IBUF                                       |                3 |              9 |         3.00 |
+|  clk_IBUF_BUFG |                                                         | VGA/display_controller_inst/current_x[9]_i_1_n_0 |                3 |             10 |         3.33 |
+|  clk_IBUF_BUFG | VGA/VGA_bitmap_inst/clk_prediv_en                       | reset_IBUF                                       |                3 |             10 |         3.33 |
+|  clk_IBUF_BUFG |                                                         | VGA/VGA_bitmap_inst/VGA_color[8]_i_1_n_0         |                3 |             12 |         4.00 |
+|  gameclock     |                                                         |                                                  |               10 |             14 |         1.40 |
+|  gameclock     | game_core/collision_detection/collision_brick_reg_0     | reset_IBUF                                       |                4 |             14 |         3.50 |
+|  clk_IBUF_BUFG |                                                         | score_disp/clock/ce_counter[0]_i_1_n_0           |                4 |             16 |         4.00 |
+|  clk_IBUF_BUFG |                                                         | VGA/display_controller_inst/SS[0]                |                7 |             19 |         2.71 |
+|  clk_IBUF_BUFG | VGA/VGA_bitmap_inst/pix_read_addr0__0                   | VGA/VGA_bitmap_inst/pix_read_addr[0]_i_1_n_0     |                5 |             19 |         3.80 |
+|  clk_IBUF_BUFG |                                                         | reset_IBUF                                       |               10 |             21 |         2.10 |
+|  gameclock     |                                                         | game_core/FSMachine/AR[0]                        |                9 |             26 |         2.89 |
+|  clk_IBUF_BUFG |                                                         | game_core/timebase/clear                         |                8 |             32 |         4.00 |
+|  clk_IBUF_BUFG | audioutput/counter_reg[0]_i_2__0_n_0                    | audioutput/pwm_counter                           |                8 |             32 |         4.00 |
+|  clk_IBUF_BUFG | audioutput/counter_reg[0]_i_2__0_n_0                    | game_core/collision_detection/beep               |                8 |             32 |         4.00 |
+|  gameclock     |                                                         | game_core/FSMachine/Q[0]                         |               21 |             50 |         2.38 |
+|  clk_IBUF_BUFG |                                                         |                                                  |               25 |             64 |         2.56 |
++----------------+---------------------------------------------------------+--------------------------------------------------+------------------+----------------+--------------+
+
+

@@ -1,0 +1,15 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Breakout.srcs/sources_1/imports/Documents/FSM.vhd" \
+"../../../../Breakout.srcs/sources_1/imports/Documents/base_de_temps.vhd" \
+"../../../../Breakout.srcs/sources_1/imports/Documents/collision_detect.vhd" \
+"../../../../Breakout.srcs/sources_1/new/edge_detector.vhd" \
+"../../../../Breakout.srcs/sources_1/imports/Documents/game.vhd" \
+"../../../../Breakout.srcs/sources_1/imports/Documents/gestion_briques.vhd" \
+"../../../../Breakout.srcs/sources_1/imports/Documents/mvm_balle.vhd" \
+"../../../../Breakout.srcs/sources_1/imports/Documents/mvt_raquette.vhd" \
+"../../../../Breakout.srcs/sources_1/imports/Documents/score_count.vhd" \
+"../../../../Breakout.srcs/sources_1/new/testbench.vhd" \
+
+# Do not sort compile order
+nosort

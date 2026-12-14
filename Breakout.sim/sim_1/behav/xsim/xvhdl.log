@@ -1,0 +1,8 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/collision_detect.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'collision_detect'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/game.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'game'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/mvm_balle.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mvm_balle'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/hp/Documents/vivado projects/Breakout/Breakout.srcs/sources_1/imports/Documents/mvt_raquette.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'mvt_raquette'
